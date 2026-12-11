@@ -1,0 +1,30 @@
+{
+  "user_key": {
+    "passphrase": "correct horse battery staple",
+    "recovery_key": "SKMP-ARQG-LM7M-LBCZ-LHIW-WZGW-7D4F-5F6X",
+    "priv_hex": "5ac52070ca21cf3d15bf8183dcf24873559f0debe82e41408423018616df57fa",
+    "blob": {
+      "pub": "NuGHQQVXsH2aC3bBu28A33yaVHaFJw5j8_JFt6iVunQ",
+      "salt": "7r1Rfe0spLUaQh-pGKCdvw",
+      "kdf": {
+        "m": 65536,
+        "t": 3,
+        "p": 1
+      },
+      "nonce": "yaNhEECZ38NgM7TL",
+      "priv_enc": "QUZ6MMvqB3RFq8Yt2llZrTSSKR6-7nSZ4-M7kGh5kvN-ecBzyGqmxkPbghwkAmfZ",
+      "recovery_nonce": "hKMbcNdKPLa4J5ru",
+      "recovery_priv_enc": "JVk-11YiQR5gP3hukQh9u25gTAQYNwkd59ydh4VUseTzi2yxMVFgNgpjvrqYz7Cb"
+    }
+  },
+  "grant": {
+    "recipient_priv_hex": "8a9d4991ed50786b9f8bb7de5b2ea43977ac2090d20d69e746330bd8401f338b",
+    "recipient_pub_hex": "54c46f7f84448773c64a36c9f3d19b317d23730eb3a2772bbf2766271d581556",
+    "secret_hex": "4243ae1dd377619a501f851a48a09f4f6aa79866634422eaca2a72ea6fe8f274",
+    "grant": {
+      "epk": "NZY4REz2ml4FMCOnETGAh7CskQj6_vcMbNZ2s7yZkEQ",
+      "nonce": "lw357b-vWryP0xBC",
+      "ct": "YxVK_1yX1fKfQMHRy_pW0q2cSjHpkeG0NTBpwn1SbxFp-8Bmq__OsCY5ZK3pJCRR"
+    }
+  }
+}

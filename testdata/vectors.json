@@ -1,0 +1,43 @@
+{
+  "domain": "envfront/release/v1\n",
+  "seed_hex": "d98cf6d387515ce266d26a5bce43b30b2b01f65e768e7ffdafb136fb02db68de",
+  "public_key": "ed25519:VfL0KH0RHav_3TIEC4ihThj8-cp6QI0Tc1AzWqECB8I",
+  "kid": "k_88d819c7",
+  "payload_json": "{\"v\":1,\"project\":\"prj_01HX8KTESTVECTOR\",\"env\":\"production\",\"version\":1,\"issued_at\":1730700010,\"expires_at\":null,\"prev\":null,\"kid\":\"k_88d819c7\",\"values\":{\"API_URL\":\"https://api.example.com\",\"FEATURE_X\":\"true\",\"UNICODE\":\"xin chào \u003cb\u003e\u0026\u003c/b\u003e\"}}",
+  "envelope": {
+    "payload": "eyJ2IjoxLCJwcm9qZWN0IjoicHJqXzAxSFg4S1RFU1RWRUNUT1IiLCJlbnYiOiJwcm9kdWN0aW9uIiwidmVyc2lvbiI6MSwiaXNzdWVkX2F0IjoxNzMwNzAwMDEwLCJleHBpcmVzX2F0IjpudWxsLCJwcmV2IjpudWxsLCJraWQiOiJrXzg4ZDgxOWM3IiwidmFsdWVzIjp7IkFQSV9VUkwiOiJodHRwczovL2FwaS5leGFtcGxlLmNvbSIsIkZFQVRVUkVfWCI6InRydWUiLCJVTklDT0RFIjoieGluIGNow6BvIDxiPiY8L2I-In19",
+    "sig": "MxdFriBMwHVzHMqiU0_TnoKwsNGIvQBe98hqxLvMiNtdzpJie1T7tXv4Z7AAdEDOgKs2QI2zsEfTIG5Pop6_BA",
+    "kid": "k_88d819c7"
+  },
+  "hash": "sha256:3b01082cecf51bfd2421e70546cc5f8f329f6b56215031fd3a9a8fa1f4529e42",
+  "tampered_payload": "eyJ2IjoxLCJwcm9qZWN0IjoicHJqXzAxSFg4S1RFU1RWRUNUT1IiLCJlbnYiOiJwcm9kdWN0aW9uIiwidmVyc2lvbiI6MSwiaXNzdWVkX2F0IjoxNzMwNzAwMDEwLCJleHBpcmVzX2F0IjpudWxsLCJwcmV2IjpudWxsLCJraWQiOiJrXzg4ZDgxOWM3IiwidmFsdWVzIjp7IkFQSV9VUkwiOiJodHRwczovL2FwaS5leGFtcGxlLmNvbSIsIkZFQVRVUkVfWCI6InRydWUiLCJVTklDT0RFIjoieGluIGNow6BvIDxiPiY8L2I-I319",
+  "chain": [
+    {
+      "version": 1,
+      "hash": "sha256:3b01082cecf51bfd2421e70546cc5f8f329f6b56215031fd3a9a8fa1f4529e42",
+      "prev": null,
+      "kid": "k_88d819c7",
+      "sig": "MxdFriBMwHVzHMqiU0_TnoKwsNGIvQBe98hqxLvMiNtdzpJie1T7tXv4Z7AAdEDOgKs2QI2zsEfTIG5Pop6_BA",
+      "issued_at": 1730700010,
+      "payload": "eyJ2IjoxLCJwcm9qZWN0IjoicHJqXzAxSFg4S1RFU1RWRUNUT1IiLCJlbnYiOiJwcm9kdWN0aW9uIiwidmVyc2lvbiI6MSwiaXNzdWVkX2F0IjoxNzMwNzAwMDEwLCJleHBpcmVzX2F0IjpudWxsLCJwcmV2IjpudWxsLCJraWQiOiJrXzg4ZDgxOWM3IiwidmFsdWVzIjp7IkFQSV9VUkwiOiJodHRwczovL2FwaS5leGFtcGxlLmNvbSIsIkZFQVRVUkVfWCI6InRydWUiLCJVTklDT0RFIjoieGluIGNow6BvIDxiPiY8L2I-In19"
+    },
+    {
+      "version": 2,
+      "hash": "sha256:d34ce685b22df649a9e144e7006b52703306c479b8f8d070bf394c8fd8d09315",
+      "prev": "sha256:3b01082cecf51bfd2421e70546cc5f8f329f6b56215031fd3a9a8fa1f4529e42",
+      "kid": "k_88d819c7",
+      "sig": "itCEslWgy07mslifs6bDD7D154xI5VmZ9NlQmQ6wubrS36ckQnRMbHqyfoWcYArn0ygMjgLAHvpamnTB2r7sAQ",
+      "issued_at": 1730700020,
+      "payload": "eyJ2IjoxLCJwcm9qZWN0IjoicHJqXzAxSFg4S1RFU1RWRUNUT1IiLCJlbnYiOiJwcm9kdWN0aW9uIiwidmVyc2lvbiI6MiwiaXNzdWVkX2F0IjoxNzMwNzAwMDIwLCJleHBpcmVzX2F0IjoxODAwMDAwMDAwLCJwcmV2Ijoic2hhMjU2OjNiMDEwODJjZWNmNTFiZmQyNDIxZTcwNTQ2Y2M1ZjhmMzI5ZjZiNTYyMTUwMzFmZDNhOWE4ZmExZjQ1MjllNDIiLCJraWQiOiJrXzg4ZDgxOWM3IiwidmFsdWVzIjp7IkFQSV9VUkwiOiJodHRwczovL2FwaS5leGFtcGxlLmNvbSIsIkZFQVRVUkVfWCI6InRydWUiLCJVTklDT0RFIjoieGluIGNow6BvIDxiPiY8L2I-In19"
+    },
+    {
+      "version": 3,
+      "hash": "sha256:5300d03f10348edc2a9791fed17d37e3337aad9f168d3d4aeba63ea08105cf0d",
+      "prev": "sha256:d34ce685b22df649a9e144e7006b52703306c479b8f8d070bf394c8fd8d09315",
+      "kid": "k_88d819c7",
+      "sig": "Co_xoipMkOsloATZm3cfx_8_nn94uX687uEuotudW5OTO-1FnMOxUJhaMlDoVY__jn-X-ENSUgp2UZRkT1iiBQ",
+      "issued_at": 1730700030,
+      "payload": "eyJ2IjoxLCJwcm9qZWN0IjoicHJqXzAxSFg4S1RFU1RWRUNUT1IiLCJlbnYiOiJwcm9kdWN0aW9uIiwidmVyc2lvbiI6MywiaXNzdWVkX2F0IjoxNzMwNzAwMDMwLCJleHBpcmVzX2F0IjpudWxsLCJwcmV2Ijoic2hhMjU2OmQzNGNlNjg1YjIyZGY2NDlhOWUxNDRlNzAwNmI1MjcwMzMwNmM0NzliOGY4ZDA3MGJmMzk0YzhmZDhkMDkzMTUiLCJraWQiOiJrXzg4ZDgxOWM3IiwidmFsdWVzIjp7IkFQSV9VUkwiOiJodHRwczovL2FwaS5leGFtcGxlLmNvbSIsIkZFQVRVUkVfWCI6InRydWUiLCJVTklDT0RFIjoieGluIGNow6BvIDxiPiY8L2I-In19"
+    }
+  ]
+}
